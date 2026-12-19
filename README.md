@@ -65,7 +65,7 @@ devtracker/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/ganesh2394/devtracker.git
+git clone https://github.com/ganesh2394/devtracker-job-portal.git
 cd devtracker
 ```
 
